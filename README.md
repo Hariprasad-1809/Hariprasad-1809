@@ -96,43 +96,48 @@ Exploring an intelligent gateway architecture for managing and orchestrating LLM
 
 <!-- ========== TECH STACK ========== -->
 
-## 🛠️ Languages, Frameworks & Tools
+## 🛠️ Tech Stack
 
-### Programming Languages
+### 💻 Programming Languages
 <p>
   <img src="https://skillicons.dev/icons?i=python,java,c,js,ts" />
 </p>
 
-### Frontend Development
+### 🎨 Frontend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vite" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite" />
 </p>
 
-### Backend Development
+### ⚙️ Backend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,spring,nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=fastapi,spring" />
 </p>
 
-### AI & Data Technologies
+### 🤖 AI & LLM Technologies
 <p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,postgres,mysql,mongodb" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RAG-0078D4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AI%20Agents-8A2BE2?style=for-the-badge"/>
 </p>
 
-### Databases, Cloud & Developer Tools
+### 🗄️ Databases
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,aws,firebase,supabase,vscode" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase" />
 </p>
 
-### Currently Exploring
+### 🔧 Tools & Platforms
 <p>
-  <img src="https://img.shields.io/badge/LLMs-412991?style=flat-square&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AI%20Agents-8A2BE2?style=flat-square"/>
-  <img src="https://img.shields.io/badge/RAG-0078D4?style=flat-square"/>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,docker,vscode,firebase" />
+</p>
+
+### 🌱 Currently Exploring
+<p>
+  <img src="https://img.shields.io/badge/Advanced%20LLM%20Applications-blue?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Autonomous%20AI%20Agents-purple?style=flat-square"/>
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
 </p>
 
----
 
 <!-- ========== GITHUB ANALYTICS ========== -->
 
@@ -140,7 +145,7 @@ Exploring an intelligent gateway architecture for managing and orchestrating LLM
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Hariprasad-1809&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
 
