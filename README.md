@@ -359,11 +359,15 @@ I'm always open to connecting with developers, exploring open-source opportuniti
 
 
 
-## 🐍 Contribution Journey
+<h2 align="center">🐍 Contribution Journey</h2>
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Hariprasad-1809/Hariprasad-1809/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
-
-</div>
-
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Hariprasad-1809/Hariprasad-1809/output/github-contribution-grid-snake.svg#gh-light-mode-only"
+    alt="GitHub Contribution Snake"
+  />
+  <img
+    src="https://raw.githubusercontent.com/Hariprasad-1809/Hariprasad-1809/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only"
+    alt="GitHub Contribution Snake Dark"
+  />
+</p>
